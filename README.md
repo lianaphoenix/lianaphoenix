@@ -3,6 +3,7 @@
 I study how digital systems and AI work in practice, and I'm building the technical skills to do ML research on them.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/liana-rakhimzhanova/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/lianaphoenix)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0575-0788)
 
 ---
@@ -12,7 +13,7 @@ I study how digital systems and AI work in practice, and I'm building the techni
 - **Education:** MPP student (Quantitative Public Policy, Digital Policy), Graduate School of Public Policy, Nazarbayev University (2025-2027). BSc in IT Management, Astana IT University.
 - **Research:** cybersecurity governance, AI policy, comparative institutional analysis (Central Asia, with China and Japan as comparison cases). Thesis on digital inequality.
 - **Now moving toward ML:** LLM agent populations, game theory, and applied ML on real data.
-- **Also:** hackathons, host team of the International Olympiad in Artificial Intelligence, former Project Manager of the AITU Gaming Club.
+- **Also:** hackathons and host team of the International Olympiad in Artificial Intelligence.
 
 ### Featured projects
 
@@ -39,4 +40,4 @@ I study how digital systems and AI work in practice, and I'm building the techni
 
 ### Right now
 
-Writing papers on AI and digital policy, working on ML projects with real-world data, and looking for research collaborations. Happy to chat, so reach out.
+Writing papers on AI and digital policy, working on ML projects with real-world data, and looking for research collaborations. Happy to chat, so reach out on Telegram: [@lianaphoenix](https://t.me/lianaphoenix).
