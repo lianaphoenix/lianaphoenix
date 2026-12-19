@@ -18,6 +18,7 @@ I study how digital systems and AI work in practice, and I'm building the techni
 
 | Project | What it does |
 |---|---|
+| [appointment](https://github.com/dianazhakupova/appointment) | My bachelor's thesis: an appointment web app built in TypeScript and Tailwind with a teammate at AITU. |
 | [digital-divide-forecasting](https://github.com/lianaphoenix/digital-divide-forecasting) | Forecasting digital inequality, linked to my master's thesis. |
 | [kz_crop_yield](https://github.com/ahir-u/kz_crop_yield) | Crop yield and drought prediction for Central Asia (paper in preparation for IEEE DG 2027, joint work). |
 | [Evolutionary Game Theory](https://github.com/Coralvsoo/Evalutionary-Game-Theory-) | Game theory project, joint work. |
