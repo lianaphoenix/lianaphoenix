@@ -26,7 +26,6 @@ I study how digital systems and AI work in practice, and I'm building the techni
 | [NASA Nearest Earth Objects](https://github.com/lianaphoenix/NASA-Nearest-Earth-Objects-Binary-Classification) | Binary classification of near-Earth objects: notebook plus written report. |
 | [phoenix-simulacrabench](https://github.com/Mazgagzam/phoenix-simulacrabench) | Team entry for the NeurIPS SimulacraBench competition (survey responses of hard-to-reach populations). |
 | [simulacra_mazga](https://github.com/lianaphoenix/simulacra_mazga) | Earlier working repo for the same competition. |
-| [Portfolio](https://github.com/lianaphoenix/portfolio) | Personal site with papers, projects and CV. |
 
 ### Stack
 
